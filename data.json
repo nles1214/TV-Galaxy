@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-25T10:44:05.091Z",
+  "updatedAt": "2026-11-26T10:15:30.222Z",
   "count": 20,
   "shows": [
     {
@@ -117,28 +117,6 @@
       "firstAirDate": "2026-11-12"
     },
     {
-      "id": 248830,
-      "title": "Stick",
-      "season": "S2",
-      "episode": "E5",
-      "category": [
-        "comedy",
-        "drama"
-      ],
-      "rating": 7.3,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/mmYoSZ23E3KcBaRpYkdSO6DRgTw.jpg",
-      "summary": "前职业高尔夫球手普莱斯·卡希尔在职业生涯受挫、婚姻破裂后，决定培养一名天赋出众却问题缠身的17岁少年桑提。在高尔夫球场内外，两人逐渐建立起特殊的关系，也各自寻找人生的新方向。",
-      "updateNote": "最新: 吉时已到 (2026-11-24) | 下集: S2E6 2026-12-01播出 | 共 2 季",
-      "time": "11-24",
-      "tags": [
-        "喜剧",
-        "剧情"
-      ],
-      "status": "new",
-      "firstAirDate": "2025-06-03"
-    },
-    {
       "id": 95396,
       "title": "Severance",
       "season": "S3",
@@ -163,6 +141,28 @@
       "firstAirDate": "2022-02-17"
     },
     {
+      "id": 248830,
+      "title": "Stick",
+      "season": "S2",
+      "episode": "E5",
+      "category": [
+        "comedy",
+        "drama"
+      ],
+      "rating": 7.3,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/mmYoSZ23E3KcBaRpYkdSO6DRgTw.jpg",
+      "summary": "前职业高尔夫球手普莱斯·卡希尔在职业生涯受挫、婚姻破裂后，决定培养一名天赋出众却问题缠身的17岁少年桑提。在高尔夫球场内外，两人逐渐建立起特殊的关系，也各自寻找人生的新方向。",
+      "updateNote": "最新: 吉时已到 (2026-11-24) | 下集: S2E6 2026-12-01播出 | 共 2 季",
+      "time": "11-24",
+      "tags": [
+        "喜剧",
+        "剧情"
+      ],
+      "status": "new",
+      "firstAirDate": "2025-06-03"
+    },
+    {
       "id": 87917,
       "title": "For All Mankind",
       "season": "S5",
@@ -181,6 +181,26 @@
         "剧情",
         "科幻",
         "War & Politics"
+      ],
+      "status": "new",
+      "firstAirDate": "2019-11-01"
+    },
+    {
+      "id": 90282,
+      "title": "The Morning Show",
+      "season": "S5",
+      "episode": "E10",
+      "category": [
+        "drama"
+      ],
+      "rating": 7.7,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/cfQiG7vE5yCqftnhNXu64f3qYLa.jpg",
+      "summary": "让我们揭开帷幕，聚焦每晨陪伴大众迎接新一天的新闻主播，走近早间新闻节目的台前幕后！",
+      "updateNote": "最新: 明知故犯 (2025-11-18) | 共 5 季",
+      "time": "11-18",
+      "tags": [
+        "剧情"
       ],
       "status": "new",
       "firstAirDate": "2019-11-01"
@@ -208,23 +228,27 @@
       "firstAirDate": "2021-09-23"
     },
     {
-      "id": 90282,
-      "title": "The Morning Show",
-      "season": "S5",
-      "episode": "E10",
+      "id": 80752,
+      "title": "See",
+      "season": "S3",
+      "episode": "E8",
       "category": [
-        "drama"
+        "drama",
+        "scifi",
+        "action"
       ],
-      "rating": 7.7,
+      "rating": 8.1,
       "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/cfQiG7vE5yCqftnhNXu64f3qYLa.jpg",
-      "summary": "让我们揭开帷幕，聚焦每晨陪伴大众迎接新一天的新闻主播，走近早间新闻节目的台前幕后！",
-      "updateNote": "最新: 明知故犯 (2025-11-18) | 共 5 季",
-      "time": "11-18",
+      "poster": "https://image.tmdb.org/t/p/w300/tzyJtfTLnAzBIrPBlEZin8Pk1mV.jpg",
+      "summary": "该剧由《浴血黑帮》编剧斯蒂文·奈特担任制作人，弗朗西斯·劳伦斯([红雀])执导，奈特与劳伦斯共同操刀剧本。剧集讲述在未来的世界，人类失去了视力，社会必须找到新的方式来交流互动、捕猎与生存。一对有视力的双胞胎诞生，所有这一切都受到挑战。莫玛将饰演一个无所畏惧的战士、领导者和守护人。",
+      "updateNote": "最新: 我看见你 (2022-10-13) | 共 3 季",
+      "time": "10-13",
       "tags": [
-        "剧情"
+        "剧情",
+        "科幻",
+        "动作"
       ],
-      "status": "new",
+      "status": "ended",
       "firstAirDate": "2019-11-01"
     },
     {
@@ -248,30 +272,6 @@
       ],
       "status": "new",
       "firstAirDate": "2024-05-07"
-    },
-    {
-      "id": 80752,
-      "title": "See",
-      "season": "S3",
-      "episode": "E8",
-      "category": [
-        "drama",
-        "scifi",
-        "action"
-      ],
-      "rating": 8.1,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/tzyJtfTLnAzBIrPBlEZin8Pk1mV.jpg",
-      "summary": "该剧由《浴血黑帮》编剧斯蒂文·奈特担任制作人，弗朗西斯·劳伦斯([红雀])执导，奈特与劳伦斯共同操刀剧本。剧集讲述在未来的世界，人类失去了视力，社会必须找到新的方式来交流互动、捕猎与生存。一对有视力的双胞胎诞生，所有这一切都受到挑战。莫玛将饰演一个无所畏惧的战士、领导者和守护人。",
-      "updateNote": "最新: 我看见你 (2022-10-13) | 共 3 季",
-      "time": "10-13",
-      "tags": [
-        "剧情",
-        "科幻",
-        "动作"
-      ],
-      "status": "ended",
-      "firstAirDate": "2019-11-01"
     },
     {
       "id": 136311,
@@ -320,6 +320,28 @@
       "firstAirDate": "2023-11-16"
     },
     {
+      "id": 241609,
+      "title": "掩耳盗邻",
+      "season": "S2",
+      "episode": "E10",
+      "category": [
+        "drama",
+        "thriller"
+      ],
+      "rating": 7.7,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/xq3pITy5MUv8eE33ybjokuhxlHe.jpg",
+      "summary": "一名金融巨擘突然痛失婚姻与事业，他开始抢劫富有的邻居来维生。在自己的社交圈中行窃，让他感到莫名的兴奋，但他也逐渐陷入一张错综复杂的致命之网中。",
+      "updateNote": "最新: 猎人之夜 (2026-06-04) | 共 2 季",
+      "time": "06-04",
+      "tags": [
+        "剧情",
+        "犯罪"
+      ],
+      "status": "new",
+      "firstAirDate": "2025-04-10"
+    },
+    {
       "id": 127235,
       "title": "Invasion",
       "season": "S3",
@@ -366,28 +388,6 @@
       "firstAirDate": "2026-04-28"
     },
     {
-      "id": 241609,
-      "title": "掩耳盗邻",
-      "season": "S2",
-      "episode": "E10",
-      "category": [
-        "drama",
-        "thriller"
-      ],
-      "rating": 7.7,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/xq3pITy5MUv8eE33ybjokuhxlHe.jpg",
-      "summary": "一名金融巨擘突然痛失婚姻与事业，他开始抢劫富有的邻居来维生。在自己的社交圈中行窃，让他感到莫名的兴奋，但他也逐渐陷入一张错综复杂的致命之网中。",
-      "updateNote": "最新: 猎人之夜 (2026-06-04) | 共 2 季",
-      "time": "06-04",
-      "tags": [
-        "剧情",
-        "犯罪"
-      ],
-      "status": "new",
-      "firstAirDate": "2025-04-10"
-    },
-    {
       "id": 225171,
       "title": "Pluribus",
       "season": "S1",
@@ -410,26 +410,26 @@
       "firstAirDate": "2025-11-06"
     },
     {
-      "id": 203744,
-      "title": "Sugar",
-      "season": "S2",
-      "episode": "E8",
+      "id": 88055,
+      "title": "Servant",
+      "season": "S4",
+      "episode": "E10",
       "category": [
         "drama",
         "thriller"
       ],
-      "rating": 7.1,
+      "rating": 7.5,
       "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/u4uF5A3lkVFTcubBhrgm8WbCz9v.jpg",
-      "summary": "故事背景设定在洛杉矶，讲述一位神秘的私家侦探在与个人心魔斗争的同时，调查一位好莱坞制片人心爱孙女的失踪案。",
-      "updateNote": "最新: 似曾相识 (2026-08-06) | 共 2 季",
-      "time": "08-06",
+      "poster": "https://image.tmdb.org/t/p/w300/k3hOXC2Uo2duEfuYbdd0Rkta3Ad.jpg",
+      "summary": "　　讲述一对夫妻因其幼小的孩子死去，十分伤心，婚姻也出现裂痕，妻子把一个假娃娃养在家里，还请了保姆，家中却发生了神秘的事：找来的小保姆也把这个孩子当成活的婴儿一般对待，更多怪事发生。到底该信故事的哪一个版本？",
+      "updateNote": "最新: 陨落 (2023-03-16) | 共 4 季",
+      "time": "03-16",
       "tags": [
         "剧情",
         "悬疑"
       ],
-      "status": "new",
-      "firstAirDate": "2024-04-04"
+      "status": "ended",
+      "firstAirDate": "2019-11-28"
     },
     {
       "id": 241554,
