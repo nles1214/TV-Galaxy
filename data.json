@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:39:06.192Z",
+  "updatedAt": "2026-12-09T13:59:24.402Z",
   "count": 20,
   "shows": [
     {
@@ -24,28 +24,6 @@
       ],
       "status": "hot",
       "firstAirDate": "2022-04-01"
-    },
-    {
-      "id": 130853,
-      "title": "坏猴子",
-      "season": "S2",
-      "episode": "E1",
-      "category": [
-        "comedy",
-        "thriller"
-      ],
-      "rating": 7.2,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/hE0F8gAafaNWadntvcnkWFt6SFj.jpg",
-      "summary": "佛罗里达州前警探安德鲁·扬西因一条被游客发现的人类断臂，意外卷入一桩谋杀案。随着调查深入，他逐渐揭开当地贪腐、贪婪与环境破坏交织的黑暗秘密。",
-      "updateNote": "最新: 你救不了所有海龟 (2026-12-01) | 下集: S2E2 2026-12-08播出 | 共 2 季",
-      "time": "12-01",
-      "tags": [
-        "喜剧",
-        "犯罪"
-      ],
-      "status": "new",
-      "firstAirDate": "2024-08-13"
     },
     {
       "id": 97546,
@@ -90,6 +68,28 @@
       ],
       "status": "new",
       "firstAirDate": "2023-05-04"
+    },
+    {
+      "id": 130853,
+      "title": "坏猴子",
+      "season": "S2",
+      "episode": "E2",
+      "category": [
+        "comedy",
+        "thriller"
+      ],
+      "rating": 7.2,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/hE0F8gAafaNWadntvcnkWFt6SFj.jpg",
+      "summary": "佛罗里达州前警探安德鲁·扬西因一条被游客发现的人类断臂，意外卷入一桩谋杀案。随着调查深入，他逐渐揭开当地贪腐、贪婪与环境破坏交织的黑暗秘密。",
+      "updateNote": "最新: 动物义警安德鲁·扬西 (2026-12-08) | 下集: S2E3 2026-12-15播出 | 共 2 季",
+      "time": "12-08",
+      "tags": [
+        "喜剧",
+        "犯罪"
+      ],
+      "status": "new",
+      "firstAirDate": "2024-08-13"
     },
     {
       "id": 87917,
@@ -139,6 +139,26 @@
       "firstAirDate": "2022-02-17"
     },
     {
+      "id": 90282,
+      "title": "The Morning Show",
+      "season": "S5",
+      "episode": "E10",
+      "category": [
+        "drama"
+      ],
+      "rating": 7.7,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/cfQiG7vE5yCqftnhNXu64f3qYLa.jpg",
+      "summary": "让我们揭开帷幕，聚焦每晨陪伴大众迎接新一天的新闻主播，走近早间新闻节目的台前幕后！",
+      "updateNote": "最新: 明知故犯 (2025-11-18) | 下集: S5E1 2027-03-30播出 | 共 5 季",
+      "time": "11-18",
+      "tags": [
+        "剧情"
+      ],
+      "status": "new",
+      "firstAirDate": "2019-11-01"
+    },
+    {
       "id": 292741,
       "title": "夜曲",
       "season": "S1",
@@ -160,26 +180,6 @@
       ],
       "status": "new",
       "firstAirDate": "2026-10-29"
-    },
-    {
-      "id": 90282,
-      "title": "The Morning Show",
-      "season": "S5",
-      "episode": "E10",
-      "category": [
-        "drama"
-      ],
-      "rating": 7.7,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/cfQiG7vE5yCqftnhNXu64f3qYLa.jpg",
-      "summary": "让我们揭开帷幕，聚焦每晨陪伴大众迎接新一天的新闻主播，走近早间新闻节目的台前幕后！",
-      "updateNote": "最新: 明知故犯 (2025-11-18) | 下集: S5E1 2027-03-30播出 | 共 5 季",
-      "time": "11-18",
-      "tags": [
-        "剧情"
-      ],
-      "status": "new",
-      "firstAirDate": "2019-11-01"
     },
     {
       "id": 93740,
@@ -207,7 +207,7 @@
       "id": 248830,
       "title": "Stick",
       "season": "S2",
-      "episode": "E6",
+      "episode": "E7",
       "category": [
         "comedy",
         "drama"
@@ -216,8 +216,8 @@
       "source": "Apple TV+",
       "poster": "https://image.tmdb.org/t/p/w300/mmYoSZ23E3KcBaRpYkdSO6DRgTw.jpg",
       "summary": "前职业高尔夫球手普莱斯·卡希尔在职业生涯受挫、婚姻破裂后，决定培养一名天赋出众却问题缠身的17岁少年桑提。在高尔夫球场内外，两人逐渐建立起特殊的关系，也各自寻找人生的新方向。",
-      "updateNote": "最新: 不安心理 (2026-12-01) | 下集: S2E7 2026-12-08播出 | 共 2 季",
-      "time": "12-01",
+      "updateNote": "最新: 柏忌夜 (2026-12-08) | 下集: S2E8 2026-12-15播出 | 共 2 季",
+      "time": "12-08",
       "tags": [
         "喜剧",
         "剧情"
@@ -248,28 +248,6 @@
       "firstAirDate": "2023-01-26"
     },
     {
-      "id": 196322,
-      "title": "Dark Matter",
-      "season": "S2",
-      "episode": "E10",
-      "category": [
-        "scifi",
-        "drama"
-      ],
-      "rating": 7.8,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/vD7dohDoe2zF2XVqIfBrjMlXgQF.jpg",
-      "summary": "物理学教授杰森被另一个平行世界的自己绑架，失去了原本的家庭和人生。为了回到妻子丹妮拉与儿子查理身边，他进入神秘的穿越装置「盒子」，在无数平行宇宙中寻找回家的路，却意外引发多个版本的自己争夺同一个人生。随着平行世界逐渐失控，杰森一家被卷入一场关于身份、选择与命运的生存危机。",
-      "updateNote": "最新: 无法平静的生活 (2026-10-29) | 共 2 季",
-      "time": "10-29",
-      "tags": [
-        "科幻",
-        "剧情"
-      ],
-      "status": "new",
-      "firstAirDate": "2024-05-07"
-    },
-    {
       "id": 80752,
       "title": "See",
       "season": "S3",
@@ -294,30 +272,6 @@
       "firstAirDate": "2019-11-01"
     },
     {
-      "id": 254630,
-      "title": "12 12 12",
-      "season": "S1",
-      "episode": "E5",
-      "category": [
-        "action",
-        "thriller",
-        "drama"
-      ],
-      "rating": 6.3,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "summary": "一宗劫案，经历12个月密谋、12小时行动。盗贼若在12天内逃过法网，就会从此逍遥法外。故事横跨三条惊心动魄的时间线，一名联邦探员与一名职业罪犯在欧洲展开生死追逐。",
-      "updateNote": "最新: 一枪为财，两枪送终 (2026-12-03) | 下集: S1E6 2026-12-10播出 | 共 1 季",
-      "time": "12-03",
-      "tags": [
-        "动作",
-        "犯罪",
-        "剧情"
-      ],
-      "status": "new",
-      "firstAirDate": "2026-11-12"
-    },
-    {
       "id": 72610,
       "title": "拼车K歌秀",
       "season": "S5",
@@ -336,6 +290,74 @@
       ],
       "status": "ended",
       "firstAirDate": "2017-08-08"
+    },
+    {
+      "id": 196322,
+      "title": "Dark Matter",
+      "season": "S2",
+      "episode": "E10",
+      "category": [
+        "scifi",
+        "drama"
+      ],
+      "rating": 7.8,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/vD7dohDoe2zF2XVqIfBrjMlXgQF.jpg",
+      "summary": "物理学教授杰森被另一个平行世界的自己绑架，失去了原本的家庭和人生。为了回到妻子丹妮拉与儿子查理身边，他进入神秘的穿越装置「盒子」，在无数平行宇宙中寻找回家的路，却意外引发多个版本的自己争夺同一个人生。随着平行世界逐渐失控，杰森一家被卷入一场关于身份、选择与命运的生存危机。",
+      "updateNote": "最新: 无法平静的生活 (2026-10-29) | 共 2 季",
+      "time": "10-29",
+      "tags": [
+        "科幻",
+        "剧情"
+      ],
+      "status": "new",
+      "firstAirDate": "2024-05-07"
+    },
+    {
+      "id": 254630,
+      "title": "12 12 12",
+      "season": "S1",
+      "episode": "E5",
+      "category": [
+        "action",
+        "thriller",
+        "drama"
+      ],
+      "rating": 6.2,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "summary": "一宗劫案，经历12个月密谋、12小时行动。盗贼若在12天内逃过法网，就会从此逍遥法外。故事横跨三条惊心动魄的时间线，一名联邦探员与一名职业罪犯在欧洲展开生死追逐。",
+      "updateNote": "最新: 一枪为财，两枪送终 (2026-12-03) | 下集: S1E6 2026-12-10播出 | 共 1 季",
+      "time": "12-03",
+      "tags": [
+        "动作",
+        "犯罪",
+        "剧情"
+      ],
+      "status": "new",
+      "firstAirDate": "2026-11-12"
+    },
+    {
+      "id": 127235,
+      "title": "Invasion",
+      "season": "S3",
+      "episode": "E10",
+      "category": [
+        "scifi",
+        "drama"
+      ],
+      "rating": 7,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/cKDdeHU8uRn1p8pLCqqFRNKkZGc.jpg",
+      "summary": "对人类生存构成威胁的外星物种访问地球。身处世界不同角落的五个普通人努力理解自己周围不断发生的混乱状况时，剧集通过他们的视角将各种事件一一实时展开。",
+      "updateNote": "最新: 尽头 (2025-10-23) | 共 3 季",
+      "time": "10-23",
+      "tags": [
+        "科幻",
+        "剧情"
+      ],
+      "status": "new",
+      "firstAirDate": "2021-10-21"
     },
     {
       "id": 270476,
@@ -360,28 +382,6 @@
       ],
       "status": "hot",
       "firstAirDate": "2026-04-28"
-    },
-    {
-      "id": 127235,
-      "title": "Invasion",
-      "season": "S3",
-      "episode": "E10",
-      "category": [
-        "scifi",
-        "drama"
-      ],
-      "rating": 7,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/cKDdeHU8uRn1p8pLCqqFRNKkZGc.jpg",
-      "summary": "对人类生存构成威胁的外星物种访问地球。身处世界不同角落的五个普通人努力理解自己周围不断发生的混乱状况时，剧集通过他们的视角将各种事件一一实时展开。",
-      "updateNote": "最新: 尽头 (2025-10-23) | 共 3 季",
-      "time": "10-23",
-      "tags": [
-        "科幻",
-        "剧情"
-      ],
-      "status": "new",
-      "firstAirDate": "2021-10-21"
     },
     {
       "id": 46518,
