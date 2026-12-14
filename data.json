@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T15:18:00.594Z",
+  "updatedAt": "2026-12-14T16:39:32.995Z",
   "count": 20,
   "shows": [
     {
@@ -25,29 +25,6 @@
       "firstAirDate": "2026-06-04"
     },
     {
-      "id": 95480,
-      "title": "Slow Horses",
-      "season": "S6",
-      "episode": "E6",
-      "category": [
-        "thriller",
-        "drama"
-      ],
-      "rating": 8.1,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/xPrBhPFundGRzXRZiRknxieycdQ.jpg",
-      "summary": "该剧根据米克·赫伦的同名系列小说改编，故事围绕着军情五处内一个不正常的特务组，以及他们讨人厌的老板：臭名满天下的杰克逊·兰姆。他们在真假难辨的间谍世界中努力着，以保卫英国免受邪恶势力的侵害。",
-      "updateNote": "最新: 末日审判 (2026-10-21) | 共 6 季",
-      "time": "10-21",
-      "tags": [
-        "犯罪",
-        "剧情",
-        "悬疑"
-      ],
-      "status": "hot",
-      "firstAirDate": "2022-04-01"
-    },
-    {
       "id": 125988,
       "title": "末日地堡",
       "season": "S4",
@@ -70,26 +47,27 @@
       "firstAirDate": "2023-05-04"
     },
     {
-      "id": 97546,
-      "title": "Ted Lasso",
-      "season": "S4",
-      "episode": "E10",
+      "id": 95480,
+      "title": "Slow Horses",
+      "season": "S6",
+      "episode": "E6",
       "category": [
-        "drama",
-        "comedy"
+        "thriller",
+        "drama"
       ],
-      "rating": 8.4,
+      "rating": 8.1,
       "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/uPtfFJmTKHCfYW2NTIND8SBeZBa.jpg",
-      "summary": "一位美国橄榄球教练受聘执教一支英国足球队；他虽然缺乏足球知识，但他乐观、坚定，而且带了很多饼干。",
-      "updateNote": "最新: 离去的女孩 (2026-10-06) | 共 4 季",
-      "time": "10-06",
+      "poster": "https://image.tmdb.org/t/p/w300/xPrBhPFundGRzXRZiRknxieycdQ.jpg",
+      "summary": "该剧根据米克·赫伦的同名系列小说改编，故事围绕着军情五处内一个不正常的特务组，以及他们讨人厌的老板：臭名满天下的杰克逊·兰姆。他们在真假难辨的间谍世界中努力着，以保卫英国免受邪恶势力的侵害。",
+      "updateNote": "最新: 末日审判 (2026-10-21) | 共 6 季",
+      "time": "10-21",
       "tags": [
+        "犯罪",
         "剧情",
-        "喜剧"
+        "悬疑"
       ],
       "status": "hot",
-      "firstAirDate": "2020-08-14"
+      "firstAirDate": "2022-04-01"
     },
     {
       "id": 130853,
@@ -114,27 +92,26 @@
       "firstAirDate": "2024-08-13"
     },
     {
-      "id": 292741,
-      "title": "夜曲",
-      "season": "S1",
-      "episode": "E8",
+      "id": 97546,
+      "title": "Ted Lasso",
+      "season": "S4",
+      "episode": "E10",
       "category": [
-        "thriller",
-        "drama"
+        "drama",
+        "comedy"
       ],
-      "rating": 7.6,
+      "rating": 8.4,
       "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/mHlARApb69J39NfmqKHseOghFJO.jpg",
-      "summary": "改编自拉尔斯·克卜勒的小说《拉撒路》和《睡魔》。恶名昭彰的连环杀手尤里克·沃尔特的一名受害者意外生还，警探乔纳·林分秒必争务求找出唯一仍然失踪的人，同时他的徒弟萨加·鲍尔则充当卧底，试图从杀手身上获得答案。",
-      "updateNote": "最新: 孤身潜伏 (2026-12-10) | 下集: S1E9 2026-12-17播出 | 共 1 季",
-      "time": "12-10",
+      "poster": "https://image.tmdb.org/t/p/w300/uPtfFJmTKHCfYW2NTIND8SBeZBa.jpg",
+      "summary": "一位美国橄榄球教练受聘执教一支英国足球队；他虽然缺乏足球知识，但他乐观、坚定，而且带了很多饼干。",
+      "updateNote": "最新: 离去的女孩 (2026-10-06) | 共 4 季",
+      "time": "10-06",
       "tags": [
-        "犯罪",
         "剧情",
-        "悬疑"
+        "喜剧"
       ],
-      "status": "new",
-      "firstAirDate": "2026-10-29"
+      "status": "hot",
+      "firstAirDate": "2020-08-14"
     },
     {
       "id": 87917,
@@ -158,6 +135,29 @@
       ],
       "status": "new",
       "firstAirDate": "2019-11-01"
+    },
+    {
+      "id": 292741,
+      "title": "夜曲",
+      "season": "S1",
+      "episode": "E8",
+      "category": [
+        "thriller",
+        "drama"
+      ],
+      "rating": 7.6,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/mHlARApb69J39NfmqKHseOghFJO.jpg",
+      "summary": "改编自拉尔斯·克卜勒的小说《拉撒路》和《睡魔》。恶名昭彰的连环杀手尤里克·沃尔特的一名受害者意外生还，警探乔纳·林分秒必争务求找出唯一仍然失踪的人，同时他的徒弟萨加·鲍尔则充当卧底，试图从杀手身上获得答案。",
+      "updateNote": "最新: 孤身潜伏 (2026-12-10) | 下集: S1E9 2026-12-17播出 | 共 1 季",
+      "time": "12-10",
+      "tags": [
+        "犯罪",
+        "剧情",
+        "悬疑"
+      ],
+      "status": "new",
+      "firstAirDate": "2026-10-29"
     },
     {
       "id": 95396,
@@ -248,6 +248,30 @@
       "firstAirDate": "2025-06-03"
     },
     {
+      "id": 254630,
+      "title": "12 12 12",
+      "season": "S1",
+      "episode": "E6",
+      "category": [
+        "action",
+        "thriller",
+        "drama"
+      ],
+      "rating": 6,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "summary": "一宗劫案，经历12个月密谋、12小时行动。盗贼若在12天内逃过法网，就会从此逍遥法外。故事横跨三条惊心动魄的时间线，一名联邦探员与一名职业罪犯在欧洲展开生死追逐。",
+      "updateNote": "最新: 摸清底细 (2026-12-10) | 下集: S1E7 2026-12-17播出 | 共 1 季",
+      "time": "12-10",
+      "tags": [
+        "动作",
+        "犯罪",
+        "剧情"
+      ],
+      "status": "new",
+      "firstAirDate": "2026-11-12"
+    },
+    {
       "id": 136311,
       "title": "Shrinking",
       "season": "S3",
@@ -268,54 +292,6 @@
       ],
       "status": "new",
       "firstAirDate": "2023-01-26"
-    },
-    {
-      "id": 254630,
-      "title": "12 12 12",
-      "season": "S1",
-      "episode": "E6",
-      "category": [
-        "action",
-        "thriller",
-        "drama"
-      ],
-      "rating": 6.1,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "summary": "一宗劫案，经历12个月密谋、12小时行动。盗贼若在12天内逃过法网，就会从此逍遥法外。故事横跨三条惊心动魄的时间线，一名联邦探员与一名职业罪犯在欧洲展开生死追逐。",
-      "updateNote": "最新: 摸清底细 (2026-12-10) | 下集: S1E7 2026-12-17播出 | 共 1 季",
-      "time": "12-10",
-      "tags": [
-        "动作",
-        "犯罪",
-        "剧情"
-      ],
-      "status": "new",
-      "firstAirDate": "2026-11-12"
-    },
-    {
-      "id": 80752,
-      "title": "See",
-      "season": "S3",
-      "episode": "E8",
-      "category": [
-        "drama",
-        "scifi",
-        "action"
-      ],
-      "rating": 8.1,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/tzyJtfTLnAzBIrPBlEZin8Pk1mV.jpg",
-      "summary": "该剧由《浴血黑帮》编剧斯蒂文·奈特担任制作人，弗朗西斯·劳伦斯([红雀])执导，奈特与劳伦斯共同操刀剧本。剧集讲述在未来的世界，人类失去了视力，社会必须找到新的方式来交流互动、捕猎与生存。一对有视力的双胞胎诞生，所有这一切都受到挑战。莫玛将饰演一个无所畏惧的战士、领导者和守护人。",
-      "updateNote": "最新: 我看见你 (2022-10-13) | 共 3 季",
-      "time": "10-13",
-      "tags": [
-        "剧情",
-        "科幻",
-        "动作"
-      ],
-      "status": "ended",
-      "firstAirDate": "2019-11-01"
     },
     {
       "id": 202411,
@@ -342,24 +318,28 @@
       "firstAirDate": "2023-11-16"
     },
     {
-      "id": 72610,
-      "title": "拼车K歌秀",
-      "season": "S5",
-      "episode": "E22",
+      "id": 80752,
+      "title": "See",
+      "season": "S3",
+      "episode": "E8",
       "category": [
-        "comedy"
+        "drama",
+        "scifi",
+        "action"
       ],
-      "rating": 6.1,
+      "rating": 8.1,
       "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/bA6tpDMoyQO8fRmXC8sHh7LQoqW.jpg",
-      "summary": "苹果已经进入了原创影视制作，并在苹果音乐客户端中播出，其最引人关注的原创节目是云集了大牌明星的《顺风车卡拉OK》（Carpool Karaoke）。\n\n　　这一剧集每一集长度为20分钟，每一集将有一位大牌明星出场，在搭乘顺风车的过程中和司机飙歌。《顺风车卡拉OK》在过去的播出过程中引发轰动，而苹果获得了本季节目的版权。",
-      "updateNote": "最新: 第 22 集 (2023-06-22) | 共 5 季",
-      "time": "06-22",
+      "poster": "https://image.tmdb.org/t/p/w300/tzyJtfTLnAzBIrPBlEZin8Pk1mV.jpg",
+      "summary": "该剧由《浴血黑帮》编剧斯蒂文·奈特担任制作人，弗朗西斯·劳伦斯([红雀])执导，奈特与劳伦斯共同操刀剧本。剧集讲述在未来的世界，人类失去了视力，社会必须找到新的方式来交流互动、捕猎与生存。一对有视力的双胞胎诞生，所有这一切都受到挑战。莫玛将饰演一个无所畏惧的战士、领导者和守护人。",
+      "updateNote": "最新: 我看见你 (2022-10-13) | 共 3 季",
+      "time": "10-13",
       "tags": [
-        "喜剧"
+        "剧情",
+        "科幻",
+        "动作"
       ],
       "status": "ended",
-      "firstAirDate": "2017-08-08"
+      "firstAirDate": "2019-11-01"
     },
     {
       "id": 127235,
@@ -384,6 +364,26 @@
       "firstAirDate": "2021-10-21"
     },
     {
+      "id": 72610,
+      "title": "拼车K歌秀",
+      "season": "S5",
+      "episode": "E22",
+      "category": [
+        "comedy"
+      ],
+      "rating": 6.1,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/bA6tpDMoyQO8fRmXC8sHh7LQoqW.jpg",
+      "summary": "苹果已经进入了原创影视制作，并在苹果音乐客户端中播出，其最引人关注的原创节目是云集了大牌明星的《顺风车卡拉OK》（Carpool Karaoke）。\n\n　　这一剧集每一集长度为20分钟，每一集将有一位大牌明星出场，在搭乘顺风车的过程中和司机飙歌。《顺风车卡拉OK》在过去的播出过程中引发轰动，而苹果获得了本季节目的版权。",
+      "updateNote": "最新: 第 22 集 (2023-06-22) | 共 5 季",
+      "time": "06-22",
+      "tags": [
+        "喜剧"
+      ],
+      "status": "ended",
+      "firstAirDate": "2017-08-08"
+    },
+    {
       "id": 196322,
       "title": "Dark Matter",
       "season": "S2",
@@ -406,6 +406,26 @@
       "firstAirDate": "2024-05-07"
     },
     {
+      "id": 94951,
+      "title": "神话任务",
+      "season": "S4",
+      "episode": "E10",
+      "category": [
+        "comedy"
+      ],
+      "rating": 7.2,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/lKTtSpxE0YiP0ZNubPRF9BYmu8M.jpg",
+      "summary": "《神话任务》是一部职场喜剧，故事围绕一群游戏开发者展开。他们负责搭建宏大的游戏世界、塑造英雄角色、谱写奇幻传奇。然而最激烈的交锋并不发生在虚拟游戏之内，而是发生在这间游戏工作室的办公室里。创意总监伊恩、首席工程师波比，连同策划、测试、管理、财务等一众性格迥异的伙伴，在创意分歧、利益博弈、职场关系与行业浪潮之中，一边打造爆款网游《渡鸦盛宴》及其后续资料片，一边面对理想、自尊、友情与现实资本的重重拉扯。从项目上线、团队分裂、自立门户，到几经波折再度重聚，这群游戏人在欢笑与矛盾中，探索创作的意义，寻找工作与生活的平衡。\n\nApple TV + 出品、育碧参与制作，罗布・麦克尔亨尼主创，一共四季。剧集以虚构爆款 MMO《神话任务：渡鸦盛宴》为载体，以轻松幽默的方式描绘游戏行业的开发百态，兼具喜剧、温情与对创意产业的思考。",
+      "updateNote": "最新: 天堂与地狱 (2025-03-25) | 共 4 季",
+      "time": "03-25",
+      "tags": [
+        "喜剧"
+      ],
+      "status": "ended",
+      "firstAirDate": "2020-02-07"
+    },
+    {
       "id": 46518,
       "title": "Masters of the Air",
       "season": "S1",
@@ -425,28 +445,6 @@
       ],
       "status": "ended",
       "firstAirDate": "2024-01-25"
-    },
-    {
-      "id": 241609,
-      "title": "掩耳盗邻",
-      "season": "S2",
-      "episode": "E10",
-      "category": [
-        "drama",
-        "thriller"
-      ],
-      "rating": 7.7,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/xq3pITy5MUv8eE33ybjokuhxlHe.jpg",
-      "summary": "一名金融巨擘突然痛失婚姻与事业，他开始抢劫富有的邻居来维生。在自己的社交圈中行窃，让他感到莫名的兴奋，但他也逐渐陷入一张错综复杂的致命之网中。",
-      "updateNote": "最新: 猎人之夜 (2026-06-04) | 共 2 季",
-      "time": "06-04",
-      "tags": [
-        "剧情",
-        "犯罪"
-      ],
-      "status": "new",
-      "firstAirDate": "2025-04-10"
     }
   ]
 }
