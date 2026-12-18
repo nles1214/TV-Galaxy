@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-17T07:56:40.133Z",
+  "updatedAt": "2026-12-18T07:34:47.080Z",
   "count": 20,
   "shows": [
     {
-      "id": 277439,
-      "title": "恐怖角",
-      "season": "S1",
-      "episode": "E10",
+      "id": 130853,
+      "title": "坏猴子",
+      "season": "S2",
+      "episode": "E3",
       "category": [
-        "thriller",
-        "drama"
+        "comedy",
+        "thriller"
       ],
-      "rating": 7.1,
+      "rating": 7.2,
       "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/a4B0RX5XFOl3nsrG4DxTTntk1gZ.jpg",
-      "summary": "一名来自他们过去、恶名昭彰的杀手获释之际，一对婚姻美满律师夫妇的生活即将陷入风暴。",
-      "updateNote": "最新: 刽子手 (2026-07-30) | 共 1 季",
-      "time": "07-30",
+      "poster": "https://image.tmdb.org/t/p/w300/hE0F8gAafaNWadntvcnkWFt6SFj.jpg",
+      "summary": "佛罗里达州前警探安德鲁·扬西因一条被游客发现的人类断臂，意外卷入一桩谋杀案。随着调查深入，他逐渐揭开当地贪腐、贪婪与环境破坏交织的黑暗秘密。",
+      "updateNote": "最新: 比外科医生更胜一筹 (2026-12-15) | 下集: S2E4 2026-12-22播出 | 共 2 季",
+      "time": "12-15",
       "tags": [
-        "犯罪",
-        "剧情"
+        "喜剧",
+        "犯罪"
       ],
-      "status": "ended",
-      "firstAirDate": "2026-06-04"
+      "status": "new",
+      "firstAirDate": "2024-08-13"
     },
     {
       "id": 95480,
@@ -48,6 +48,28 @@
       "firstAirDate": "2022-04-01"
     },
     {
+      "id": 277439,
+      "title": "恐怖角",
+      "season": "S1",
+      "episode": "E10",
+      "category": [
+        "thriller",
+        "drama"
+      ],
+      "rating": 7.1,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/a4B0RX5XFOl3nsrG4DxTTntk1gZ.jpg",
+      "summary": "一名来自他们过去、恶名昭彰的杀手获释之际，一对婚姻美满律师夫妇的生活即将陷入风暴。",
+      "updateNote": "最新: 刽子手 (2026-07-30) | 共 1 季",
+      "time": "07-30",
+      "tags": [
+        "犯罪",
+        "剧情"
+      ],
+      "status": "ended",
+      "firstAirDate": "2026-06-04"
+    },
+    {
       "id": 125988,
       "title": "末日地堡",
       "season": "S4",
@@ -68,28 +90,6 @@
       ],
       "status": "new",
       "firstAirDate": "2023-05-04"
-    },
-    {
-      "id": 130853,
-      "title": "坏猴子",
-      "season": "S2",
-      "episode": "E3",
-      "category": [
-        "comedy",
-        "thriller"
-      ],
-      "rating": 7.2,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/hE0F8gAafaNWadntvcnkWFt6SFj.jpg",
-      "summary": "佛罗里达州前警探安德鲁·扬西因一条被游客发现的人类断臂，意外卷入一桩谋杀案。随着调查深入，他逐渐揭开当地贪腐、贪婪与环境破坏交织的黑暗秘密。",
-      "updateNote": "最新: 比外科医生更胜一筹 (2026-12-15) | 下集: S2E4 2026-12-22播出 | 共 2 季",
-      "time": "12-15",
-      "tags": [
-        "喜剧",
-        "犯罪"
-      ],
-      "status": "new",
-      "firstAirDate": "2024-08-13"
     },
     {
       "id": 97546,
@@ -164,7 +164,7 @@
       "id": 292741,
       "title": "夜曲",
       "season": "S1",
-      "episode": "E8",
+      "episode": "E9",
       "category": [
         "thriller",
         "drama"
@@ -173,8 +173,8 @@
       "source": "Apple TV+",
       "poster": "https://image.tmdb.org/t/p/w300/mHlARApb69J39NfmqKHseOghFJO.jpg",
       "summary": "改编自拉尔斯·克卜勒的小说《拉撒路》和《睡魔》。恶名昭彰的连环杀手尤里克·沃尔特的一名受害者意外生还，警探乔纳·林分秒必争务求找出唯一仍然失踪的人，同时他的徒弟萨加·鲍尔则充当卧底，试图从杀手身上获得答案。",
-      "updateNote": "最新: 孤身潜伏 (2026-12-10) | 下集: S1E9 2026-12-17播出 | 共 1 季",
-      "time": "12-10",
+      "updateNote": "最新: 重聚 (2026-12-17) | 下集: S1E10 2026-12-24播出 | 共 1 季",
+      "time": "12-17",
       "tags": [
         "犯罪",
         "剧情",
@@ -182,6 +182,28 @@
       ],
       "status": "new",
       "firstAirDate": "2026-10-29"
+    },
+    {
+      "id": 248830,
+      "title": "Stick",
+      "season": "S2",
+      "episode": "E8",
+      "category": [
+        "comedy",
+        "drama"
+      ],
+      "rating": 7.4,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/mmYoSZ23E3KcBaRpYkdSO6DRgTw.jpg",
+      "summary": "前职业高尔夫球手普莱斯·卡希尔在职业生涯受挫、婚姻破裂后，决定培养一名天赋出众却问题缠身的17岁少年桑提。在高尔夫球场内外，两人逐渐建立起特殊的关系，也各自寻找人生的新方向。",
+      "updateNote": "最新: 快果岭 不留球 (2026-12-15) | 下集: S2E9 2026-12-22播出 | 共 2 季",
+      "time": "12-15",
+      "tags": [
+        "喜剧",
+        "剧情"
+      ],
+      "status": "new",
+      "firstAirDate": "2025-06-03"
     },
     {
       "id": 90282,
@@ -226,52 +248,6 @@
       "firstAirDate": "2021-09-23"
     },
     {
-      "id": 254630,
-      "title": "12 12 12",
-      "season": "S1",
-      "episode": "E6",
-      "category": [
-        "action",
-        "thriller",
-        "drama"
-      ],
-      "rating": 6,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "summary": "一宗劫案，经历12个月密谋、12小时行动。盗贼若在12天内逃过法网，就会从此逍遥法外。故事横跨三条惊心动魄的时间线，一名联邦探员与一名职业罪犯在欧洲展开生死追逐。",
-      "updateNote": "最新: 摸清底细 (2026-12-10) | 下集: S1E7 2026-12-17播出 | 共 1 季",
-      "time": "12-10",
-      "tags": [
-        "动作",
-        "犯罪",
-        "剧情"
-      ],
-      "status": "new",
-      "firstAirDate": "2026-11-12"
-    },
-    {
-      "id": 248830,
-      "title": "Stick",
-      "season": "S2",
-      "episode": "E8",
-      "category": [
-        "comedy",
-        "drama"
-      ],
-      "rating": 7.4,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/mmYoSZ23E3KcBaRpYkdSO6DRgTw.jpg",
-      "summary": "前职业高尔夫球手普莱斯·卡希尔在职业生涯受挫、婚姻破裂后，决定培养一名天赋出众却问题缠身的17岁少年桑提。在高尔夫球场内外，两人逐渐建立起特殊的关系，也各自寻找人生的新方向。",
-      "updateNote": "最新: 快果岭 不留球 (2026-12-15) | 下集: S2E9 2026-12-22播出 | 共 2 季",
-      "time": "12-15",
-      "tags": [
-        "喜剧",
-        "剧情"
-      ],
-      "status": "new",
-      "firstAirDate": "2025-06-03"
-    },
-    {
       "id": 136311,
       "title": "Shrinking",
       "season": "S3",
@@ -292,6 +268,30 @@
       ],
       "status": "new",
       "firstAirDate": "2023-01-26"
+    },
+    {
+      "id": 254630,
+      "title": "12 12 12",
+      "season": "S1",
+      "episode": "E7",
+      "category": [
+        "action",
+        "thriller",
+        "drama"
+      ],
+      "rating": 6,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "summary": "一宗劫案，经历12个月密谋、12小时行动。盗贼若在12天内逃过法网，就会从此逍遥法外。故事横跨三条惊心动魄的时间线，一名联邦探员与一名职业罪犯在欧洲展开生死追逐。",
+      "updateNote": "最新: 同道中人 (2026-12-17) | 下集: S1E8 2026-12-24播出 | 共 1 季",
+      "time": "12-17",
+      "tags": [
+        "动作",
+        "犯罪",
+        "剧情"
+      ],
+      "status": "new",
+      "firstAirDate": "2026-11-12"
     },
     {
       "id": 80752,
@@ -364,28 +364,6 @@
       "firstAirDate": "2021-10-21"
     },
     {
-      "id": 196322,
-      "title": "Dark Matter",
-      "season": "S2",
-      "episode": "E10",
-      "category": [
-        "scifi",
-        "drama"
-      ],
-      "rating": 7.8,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/vD7dohDoe2zF2XVqIfBrjMlXgQF.jpg",
-      "summary": "物理学教授杰森被另一个平行世界的自己绑架，失去了原本的家庭和人生。为了回到妻子丹妮拉与儿子查理身边，他进入神秘的穿越装置「盒子」，在无数平行宇宙中寻找回家的路，却意外引发多个版本的自己争夺同一个人生。随着平行世界逐渐失控，杰森一家被卷入一场关于身份、选择与命运的生存危机。",
-      "updateNote": "最新: 无法平静的生活 (2026-10-29) | 共 2 季",
-      "time": "10-29",
-      "tags": [
-        "科幻",
-        "剧情"
-      ],
-      "status": "new",
-      "firstAirDate": "2024-05-07"
-    },
-    {
       "id": 270476,
       "title": "寡妇湾",
       "season": "S2",
@@ -428,6 +406,28 @@
       ],
       "status": "ended",
       "firstAirDate": "2020-02-07"
+    },
+    {
+      "id": 196322,
+      "title": "Dark Matter",
+      "season": "S2",
+      "episode": "E10",
+      "category": [
+        "scifi",
+        "drama"
+      ],
+      "rating": 7.8,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/vD7dohDoe2zF2XVqIfBrjMlXgQF.jpg",
+      "summary": "物理学教授杰森被另一个平行世界的自己绑架，失去了原本的家庭和人生。为了回到妻子丹妮拉与儿子查理身边，他进入神秘的穿越装置「盒子」，在无数平行宇宙中寻找回家的路，却意外引发多个版本的自己争夺同一个人生。随着平行世界逐渐失控，杰森一家被卷入一场关于身份、选择与命运的生存危机。",
+      "updateNote": "最新: 无法平静的生活 (2026-10-29) | 共 2 季",
+      "time": "10-29",
+      "tags": [
+        "科幻",
+        "剧情"
+      ],
+      "status": "new",
+      "firstAirDate": "2024-05-07"
     },
     {
       "id": 72610,
