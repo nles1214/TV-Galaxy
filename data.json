@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:16:27.386Z",
+  "updatedAt": "2026-12-20T07:26:00.600Z",
   "count": 20,
   "shows": [
     {
@@ -25,28 +25,6 @@
       "firstAirDate": "2024-08-13"
     },
     {
-      "id": 125988,
-      "title": "末日地堡",
-      "season": "S4",
-      "episode": "E10",
-      "category": [
-        "scifi",
-        "drama"
-      ],
-      "rating": 8.2,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/gSvAV1uyOisUNnzND9XQbDTNMg4.jpg",
-      "summary": "末日后的世界，人类被困在神秘地堡中，与外界隔绝。工程师朱丽叶·尼科尔斯因接连发生的死亡事件展开调查，逐渐揭开地堡社会背后的秘密与真相。该剧基于休·豪伊所著同名畅销科幻系列小说改编。",
-      "updateNote": "最新: 特洛伊 (2026-09-03) | 下集: S4E1 2027-07-08播出 | 共 4 季",
-      "time": "09-03",
-      "tags": [
-        "科幻",
-        "剧情"
-      ],
-      "status": "new",
-      "firstAirDate": "2023-05-04"
-    },
-    {
       "id": 95480,
       "title": "Slow Horses",
       "season": "S6",
@@ -68,6 +46,28 @@
       ],
       "status": "hot",
       "firstAirDate": "2022-04-01"
+    },
+    {
+      "id": 125988,
+      "title": "末日地堡",
+      "season": "S4",
+      "episode": "E10",
+      "category": [
+        "scifi",
+        "drama"
+      ],
+      "rating": 8.2,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/gSvAV1uyOisUNnzND9XQbDTNMg4.jpg",
+      "summary": "末日后的世界，人类被困在神秘地堡中，与外界隔绝。工程师朱丽叶·尼科尔斯因接连发生的死亡事件展开调查，逐渐揭开地堡社会背后的秘密与真相。该剧基于休·豪伊所著同名畅销科幻系列小说改编。",
+      "updateNote": "最新: 特洛伊 (2026-09-03) | 下集: S4E1 2027-07-08播出 | 共 4 季",
+      "time": "09-03",
+      "tags": [
+        "科幻",
+        "剧情"
+      ],
+      "status": "new",
+      "firstAirDate": "2023-05-04"
     },
     {
       "id": 97546,
@@ -92,26 +92,27 @@
       "firstAirDate": "2020-08-14"
     },
     {
-      "id": 277439,
-      "title": "恐怖角",
+      "id": 292741,
+      "title": "夜曲",
       "season": "S1",
-      "episode": "E10",
+      "episode": "E9",
       "category": [
         "thriller",
         "drama"
       ],
-      "rating": 7.1,
+      "rating": 7.6,
       "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/a4B0RX5XFOl3nsrG4DxTTntk1gZ.jpg",
-      "summary": "一名来自他们过去、恶名昭彰的杀手获释之际，一对婚姻美满律师夫妇的生活即将陷入风暴。",
-      "updateNote": "最新: 刽子手 (2026-07-30) | 共 1 季",
-      "time": "07-30",
+      "poster": "https://image.tmdb.org/t/p/w300/mHlARApb69J39NfmqKHseOghFJO.jpg",
+      "summary": "改编自拉尔斯·克卜勒的小说《拉撒路》和《睡魔》。恶名昭彰的连环杀手尤里克·沃尔特的一名受害者意外生还，警探乔纳·林分秒必争务求找出唯一仍然失踪的人，同时他的徒弟萨加·鲍尔则充当卧底，试图从杀手身上获得答案。",
+      "updateNote": "最新: 重聚 (2026-12-17) | 下集: S1E10 2026-12-24播出 | 共 1 季",
+      "time": "12-17",
       "tags": [
         "犯罪",
-        "剧情"
+        "剧情",
+        "悬疑"
       ],
-      "status": "ended",
-      "firstAirDate": "2026-06-04"
+      "status": "new",
+      "firstAirDate": "2026-10-29"
     },
     {
       "id": 87917,
@@ -183,29 +184,6 @@
       "firstAirDate": "2025-06-03"
     },
     {
-      "id": 292741,
-      "title": "夜曲",
-      "season": "S1",
-      "episode": "E9",
-      "category": [
-        "thriller",
-        "drama"
-      ],
-      "rating": 7.6,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/mHlARApb69J39NfmqKHseOghFJO.jpg",
-      "summary": "改编自拉尔斯·克卜勒的小说《拉撒路》和《睡魔》。恶名昭彰的连环杀手尤里克·沃尔特的一名受害者意外生还，警探乔纳·林分秒必争务求找出唯一仍然失踪的人，同时他的徒弟萨加·鲍尔则充当卧底，试图从杀手身上获得答案。",
-      "updateNote": "最新: 重聚 (2026-12-17) | 下集: S1E10 2026-12-24播出 | 共 1 季",
-      "time": "12-17",
-      "tags": [
-        "犯罪",
-        "剧情",
-        "悬疑"
-      ],
-      "status": "new",
-      "firstAirDate": "2026-10-29"
-    },
-    {
       "id": 90282,
       "title": "The Morning Show",
       "season": "S5",
@@ -224,6 +202,52 @@
       ],
       "status": "new",
       "firstAirDate": "2019-11-01"
+    },
+    {
+      "id": 277439,
+      "title": "恐怖角",
+      "season": "S1",
+      "episode": "E10",
+      "category": [
+        "thriller",
+        "drama"
+      ],
+      "rating": 7.1,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/a4B0RX5XFOl3nsrG4DxTTntk1gZ.jpg",
+      "summary": "一名来自他们过去、恶名昭彰的杀手获释之际，一对婚姻美满律师夫妇的生活即将陷入风暴。",
+      "updateNote": "最新: 刽子手 (2026-07-30) | 共 1 季",
+      "time": "07-30",
+      "tags": [
+        "犯罪",
+        "剧情"
+      ],
+      "status": "ended",
+      "firstAirDate": "2026-06-04"
+    },
+    {
+      "id": 254630,
+      "title": "12 12 12",
+      "season": "S1",
+      "episode": "E7",
+      "category": [
+        "action",
+        "thriller",
+        "drama"
+      ],
+      "rating": 6.1,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "summary": "一宗劫案，经历12个月密谋、12小时行动。盗贼若在12天内逃过法网，就会从此逍遥法外。故事横跨三条惊心动魄的时间线，一名联邦探员与一名职业罪犯在欧洲展开生死追逐。",
+      "updateNote": "最新: 同道中人 (2026-12-17) | 下集: S1E8 2026-12-24播出 | 共 1 季",
+      "time": "12-17",
+      "tags": [
+        "动作",
+        "犯罪",
+        "剧情"
+      ],
+      "status": "new",
+      "firstAirDate": "2026-11-12"
     },
     {
       "id": 93740,
@@ -270,28 +294,28 @@
       "firstAirDate": "2023-01-26"
     },
     {
-      "id": 254630,
-      "title": "12 12 12",
-      "season": "S1",
-      "episode": "E7",
+      "id": 270476,
+      "title": "寡妇湾",
+      "season": "S2",
+      "episode": "E10",
       "category": [
-        "action",
-        "thriller",
-        "drama"
+        "drama",
+        "comedy",
+        "thriller"
       ],
-      "rating": 6.1,
+      "rating": 8,
       "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "summary": "一宗劫案，经历12个月密谋、12小时行动。盗贼若在12天内逃过法网，就会从此逍遥法外。故事横跨三条惊心动魄的时间线，一名联邦探员与一名职业罪犯在欧洲展开生死追逐。",
-      "updateNote": "最新: 同道中人 (2026-12-17) | 下集: S1E8 2026-12-24播出 | 共 1 季",
-      "time": "12-17",
+      "poster": "https://image.tmdb.org/t/p/w300/mTJIgeN8Z0fvqf0JHlncWWWPKTe.jpg",
+      "summary": "新英格兰小岛寡妇湾长期流传着关于诅咒的传说。市长汤姆·洛夫蒂斯试图将小岛打造为旅游胜地，却在游客涌入后接连遭遇一系列诡异事件。随着事态不断失控，笼罩小岛的神秘传说逐渐成为现实。",
+      "updateNote": "最新: 希望您旅行愉快 (2026-06-16) | 共 2 季",
+      "time": "06-16",
       "tags": [
-        "动作",
-        "犯罪",
-        "剧情"
+        "剧情",
+        "喜剧",
+        "悬疑"
       ],
-      "status": "new",
-      "firstAirDate": "2026-11-12"
+      "status": "hot",
+      "firstAirDate": "2026-04-28"
     },
     {
       "id": 80752,
@@ -404,30 +428,6 @@
       ],
       "status": "new",
       "firstAirDate": "2024-05-07"
-    },
-    {
-      "id": 270476,
-      "title": "寡妇湾",
-      "season": "S2",
-      "episode": "E10",
-      "category": [
-        "drama",
-        "comedy",
-        "thriller"
-      ],
-      "rating": 8,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/mTJIgeN8Z0fvqf0JHlncWWWPKTe.jpg",
-      "summary": "新英格兰小岛寡妇湾长期流传着关于诅咒的传说。市长汤姆·洛夫蒂斯试图将小岛打造为旅游胜地，却在游客涌入后接连遭遇一系列诡异事件。随着事态不断失控，笼罩小岛的神秘传说逐渐成为现实。",
-      "updateNote": "最新: 希望您旅行愉快 (2026-06-16) | 共 2 季",
-      "time": "06-16",
-      "tags": [
-        "剧情",
-        "喜剧",
-        "悬疑"
-      ],
-      "status": "hot",
-      "firstAirDate": "2026-04-28"
     },
     {
       "id": 72610,
