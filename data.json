@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-22T08:16:48.854Z",
+  "updatedAt": "2026-12-23T08:06:37.190Z",
   "count": 20,
   "shows": [
     {
       "id": 130853,
       "title": "坏猴子",
       "season": "S2",
-      "episode": "E3",
+      "episode": "E4",
       "category": [
         "comedy",
         "thriller"
@@ -15,8 +15,8 @@
       "source": "Apple TV+",
       "poster": "https://image.tmdb.org/t/p/w300/hE0F8gAafaNWadntvcnkWFt6SFj.jpg",
       "summary": "佛罗里达州前警探安德鲁·扬西因一条被游客发现的人类断臂，意外卷入一桩谋杀案。随着调查深入，他逐渐揭开当地贪腐、贪婪与环境破坏交织的黑暗秘密。",
-      "updateNote": "最新: 比外科医生更胜一筹 (2026-12-15) | 下集: S2E4 2026-12-22播出 | 共 2 季",
-      "time": "12-15",
+      "updateNote": "最新: 第 4 集 (2026-12-22) | 下集: S2E5 2026-12-29播出 | 共 2 季",
+      "time": "12-22",
       "tags": [
         "喜剧",
         "犯罪"
@@ -81,8 +81,8 @@
       "rating": 8.4,
       "source": "Apple TV+",
       "poster": "https://image.tmdb.org/t/p/w300/uPtfFJmTKHCfYW2NTIND8SBeZBa.jpg",
-      "summary": "一位美国橄榄球教练受聘执教一支英国足球队；他虽然缺乏足球知识，但他乐观、坚定，而且带了很多饼干。",
-      "updateNote": "最新: 离去的女孩 (2026-10-06) | 共 4 季",
+      "summary": "美式橄榄球教练泰德·拉索受聘前往英格兰执教一支足球队，尽管他对此毫无经验。面对冷嘲热讽的球员与满心疑虑的小镇居民，他能让大家认同「泰德·拉索之道」吗？",
+      "updateNote": "最新: 活着 (2026-10-06) | 共 4 季",
       "time": "10-06",
       "tags": [
         "剧情",
@@ -102,8 +102,8 @@
       ],
       "rating": 7.6,
       "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/mHlARApb69J39NfmqKHseOghFJO.jpg",
-      "summary": "改编自拉尔斯·克卜勒的小说《拉撒路》和《睡魔》。恶名昭彰的连环杀手尤里克·沃尔特的一名受害者意外生还，警探乔纳·林分秒必争务求找出唯一仍然失踪的人，同时他的徒弟萨加·鲍尔则充当卧底，试图从杀手身上获得答案。",
+      "poster": "https://image.tmdb.org/t/p/w300/8mUgCj3ucAt2gzf5lb23EfM2HjH.jpg",
+      "summary": "恶名昭彰的连环杀手尤里克·沃尔特的一名受害者意外生还，警探乔纳·林分秒必争务求找出唯一仍然失踪的人，同时他的徒弟萨加·鲍尔则充当卧底，试图从杀手身上获得答案。改编自拉尔斯·克卜勒的小说《拉撒路》和《睡魔》。",
       "updateNote": "最新: 重聚 (2026-12-17) | 下集: S1E10 2026-12-24播出 | 共 1 季",
       "time": "12-17",
       "tags": [
@@ -165,7 +165,7 @@
       "id": 248830,
       "title": "Stick",
       "season": "S2",
-      "episode": "E8",
+      "episode": "E9",
       "category": [
         "comedy",
         "drama"
@@ -174,8 +174,8 @@
       "source": "Apple TV+",
       "poster": "https://image.tmdb.org/t/p/w300/mmYoSZ23E3KcBaRpYkdSO6DRgTw.jpg",
       "summary": "前职业高尔夫球手普莱斯·卡希尔在职业生涯受挫、婚姻破裂后，决定培养一名天赋出众却问题缠身的17岁少年桑提。在高尔夫球场内外，两人逐渐建立起特殊的关系，也各自寻找人生的新方向。",
-      "updateNote": "最新: 快果岭 不留球 (2026-12-15) | 下集: S2E9 2026-12-22播出 | 共 2 季",
-      "time": "12-15",
+      "updateNote": "最新: 第 9 集 (2026-12-22) | 下集: S2E10 2026-12-29播出 | 共 2 季",
+      "time": "12-22",
       "tags": [
         "喜剧",
         "剧情"
@@ -184,48 +184,26 @@
       "firstAirDate": "2025-06-03"
     },
     {
-      "id": 90282,
-      "title": "The Morning Show",
-      "season": "S5",
+      "id": 93740,
+      "title": "Foundation",
+      "season": "S3",
       "episode": "E10",
       "category": [
+        "scifi",
         "drama"
       ],
       "rating": 7.7,
       "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/cfQiG7vE5yCqftnhNXu64f3qYLa.jpg",
-      "summary": "让我们揭开帷幕，聚焦每晨陪伴大众迎接新一天的新闻主播，走近早间新闻节目的台前幕后！",
-      "updateNote": "最新: 明知故犯 (2025-11-18) | 下集: S5E1 2027-03-30播出 | 共 5 季",
-      "time": "11-18",
+      "poster": "https://image.tmdb.org/t/p/w300/kNYbxPW4opiaPJuonbgfFKUzMOg.jpg",
+      "summary": "故事设定于虚构的未来，人类散布在银河系中的各个星球，但都从属于银河帝国(Galactic Empire)的统治之下，一位心理史学家却给出一个预言：帝国即将分崩离析，文明将会灰飞烟灭，为了维系人类这个族群，他不得不行动起来。",
+      "updateNote": "最新: 黑暗时代 (2025-09-11) | 共 3 季",
+      "time": "09-11",
       "tags": [
+        "科幻",
         "剧情"
       ],
       "status": "new",
-      "firstAirDate": "2019-11-01"
-    },
-    {
-      "id": 270476,
-      "title": "寡妇湾",
-      "season": "S2",
-      "episode": "E10",
-      "category": [
-        "drama",
-        "comedy",
-        "thriller"
-      ],
-      "rating": 8,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/mTJIgeN8Z0fvqf0JHlncWWWPKTe.jpg",
-      "summary": "新英格兰小岛寡妇湾长期流传着关于诅咒的传说。市长汤姆·洛夫蒂斯试图将小岛打造为旅游胜地，却在游客涌入后接连遭遇一系列诡异事件。随着事态不断失控，笼罩小岛的神秘传说逐渐成为现实。",
-      "updateNote": "最新: 希望您旅行愉快 (2026-06-16) | 共 2 季",
-      "time": "06-16",
-      "tags": [
-        "剧情",
-        "喜剧",
-        "悬疑"
-      ],
-      "status": "hot",
-      "firstAirDate": "2026-04-28"
+      "firstAirDate": "2021-09-23"
     },
     {
       "id": 254630,
@@ -252,26 +230,48 @@
       "firstAirDate": "2026-11-12"
     },
     {
-      "id": 93740,
-      "title": "Foundation",
-      "season": "S3",
+      "id": 270476,
+      "title": "寡妇湾",
+      "season": "S2",
       "episode": "E10",
       "category": [
-        "scifi",
+        "drama",
+        "comedy",
+        "thriller"
+      ],
+      "rating": 8,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/mTJIgeN8Z0fvqf0JHlncWWWPKTe.jpg",
+      "summary": "新英格兰小岛寡妇湾长期流传着关于诅咒的传说。市长汤姆·洛夫蒂斯试图将小岛打造为旅游胜地，却在游客涌入后接连遭遇一系列诡异事件。随着事态不断失控，笼罩小岛的神秘传说逐渐成为现实。",
+      "updateNote": "最新: 希望您旅行愉快 (2026-06-16) | 共 2 季",
+      "time": "06-16",
+      "tags": [
+        "剧情",
+        "喜剧",
+        "悬疑"
+      ],
+      "status": "hot",
+      "firstAirDate": "2026-04-28"
+    },
+    {
+      "id": 90282,
+      "title": "The Morning Show",
+      "season": "S5",
+      "episode": "E10",
+      "category": [
         "drama"
       ],
       "rating": 7.7,
       "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/kNYbxPW4opiaPJuonbgfFKUzMOg.jpg",
-      "summary": "故事设定于虚构的未来，人类散布在银河系中的各个星球，但都从属于银河帝国(Galactic Empire)的统治之下，一位心理史学家却给出一个预言：帝国即将分崩离析，文明将会灰飞烟灭，为了维系人类这个族群，他不得不行动起来。",
-      "updateNote": "最新: 黑暗时代 (2025-09-11) | 共 3 季",
-      "time": "09-11",
+      "poster": "https://image.tmdb.org/t/p/w300/cfQiG7vE5yCqftnhNXu64f3qYLa.jpg",
+      "summary": "让我们揭开帷幕，聚焦每晨陪伴大众迎接新一天的新闻主播，走近早间新闻节目的台前幕后！",
+      "updateNote": "最新: 明知故犯 (2025-11-18) | 下集: S5E1 2027-03-30播出 | 共 5 季",
+      "time": "11-18",
       "tags": [
-        "科幻",
         "剧情"
       ],
       "status": "new",
-      "firstAirDate": "2021-09-23"
+      "firstAirDate": "2019-11-01"
     },
     {
       "id": 136311,
@@ -316,28 +316,6 @@
       ],
       "status": "ended",
       "firstAirDate": "2026-06-04"
-    },
-    {
-      "id": 127235,
-      "title": "Invasion",
-      "season": "S3",
-      "episode": "E10",
-      "category": [
-        "scifi",
-        "drama"
-      ],
-      "rating": 7,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/cKDdeHU8uRn1p8pLCqqFRNKkZGc.jpg",
-      "summary": "对人类生存构成威胁的外星物种访问地球。身处世界不同角落的五个普通人努力理解自己周围不断发生的混乱状况时，剧集通过他们的视角将各种事件一一实时展开。",
-      "updateNote": "最新: 尽头 (2025-10-23) | 共 3 季",
-      "time": "10-23",
-      "tags": [
-        "科幻",
-        "剧情"
-      ],
-      "status": "new",
-      "firstAirDate": "2021-10-21"
     },
     {
       "id": 202411,
@@ -388,24 +366,48 @@
       "firstAirDate": "2019-11-01"
     },
     {
-      "id": 94951,
-      "title": "神话任务",
-      "season": "S4",
+      "id": 127235,
+      "title": "Invasion",
+      "season": "S3",
       "episode": "E10",
       "category": [
-        "comedy"
+        "scifi",
+        "drama"
       ],
-      "rating": 7.2,
+      "rating": 7,
       "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/lKTtSpxE0YiP0ZNubPRF9BYmu8M.jpg",
-      "summary": "《神话任务》是一部职场喜剧，故事围绕一群游戏开发者展开。他们负责搭建宏大的游戏世界、塑造英雄角色、谱写奇幻传奇。然而最激烈的交锋并不发生在虚拟游戏之内，而是发生在这间游戏工作室的办公室里。创意总监伊恩、首席工程师波比，连同策划、测试、管理、财务等一众性格迥异的伙伴，在创意分歧、利益博弈、职场关系与行业浪潮之中，一边打造爆款网游《渡鸦盛宴》及其后续资料片，一边面对理想、自尊、友情与现实资本的重重拉扯。从项目上线、团队分裂、自立门户，到几经波折再度重聚，这群游戏人在欢笑与矛盾中，探索创作的意义，寻找工作与生活的平衡。\n\nApple TV + 出品、育碧参与制作，罗布・麦克尔亨尼主创，一共四季。剧集以虚构爆款 MMO《神话任务：渡鸦盛宴》为载体，以轻松幽默的方式描绘游戏行业的开发百态，兼具喜剧、温情与对创意产业的思考。",
-      "updateNote": "最新: 天堂与地狱 (2025-03-25) | 共 4 季",
-      "time": "03-25",
+      "poster": "https://image.tmdb.org/t/p/w300/cKDdeHU8uRn1p8pLCqqFRNKkZGc.jpg",
+      "summary": "对人类生存构成威胁的外星物种访问地球。身处世界不同角落的五个普通人努力理解自己周围不断发生的混乱状况时，剧集通过他们的视角将各种事件一一实时展开。",
+      "updateNote": "最新: 尽头 (2025-10-23) | 共 3 季",
+      "time": "10-23",
       "tags": [
-        "喜剧"
+        "科幻",
+        "剧情"
       ],
-      "status": "ended",
-      "firstAirDate": "2020-02-07"
+      "status": "new",
+      "firstAirDate": "2021-10-21"
+    },
+    {
+      "id": 241609,
+      "title": "掩耳盗邻",
+      "season": "S2",
+      "episode": "E10",
+      "category": [
+        "drama",
+        "thriller"
+      ],
+      "rating": 7.7,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/xq3pITy5MUv8eE33ybjokuhxlHe.jpg",
+      "summary": "一名金融巨擘突然痛失婚姻与事业，他开始抢劫富有的邻居来维生。在自己的社交圈中行窃，让他感到莫名的兴奋，但他也逐渐陷入一张错综复杂的致命之网中。",
+      "updateNote": "最新: 猎人之夜 (2026-06-04) | 共 2 季",
+      "time": "06-04",
+      "tags": [
+        "剧情",
+        "犯罪"
+      ],
+      "status": "new",
+      "firstAirDate": "2025-04-10"
     },
     {
       "id": 196322,
@@ -430,26 +432,24 @@
       "firstAirDate": "2024-05-07"
     },
     {
-      "id": 241609,
-      "title": "掩耳盗邻",
-      "season": "S2",
+      "id": 94951,
+      "title": "神话任务",
+      "season": "S4",
       "episode": "E10",
       "category": [
-        "drama",
-        "thriller"
+        "comedy"
       ],
-      "rating": 7.7,
+      "rating": 7.2,
       "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/xq3pITy5MUv8eE33ybjokuhxlHe.jpg",
-      "summary": "一名金融巨擘突然痛失婚姻与事业，他开始抢劫富有的邻居来维生。在自己的社交圈中行窃，让他感到莫名的兴奋，但他也逐渐陷入一张错综复杂的致命之网中。",
-      "updateNote": "最新: 猎人之夜 (2026-06-04) | 共 2 季",
-      "time": "06-04",
+      "poster": "https://image.tmdb.org/t/p/w300/lKTtSpxE0YiP0ZNubPRF9BYmu8M.jpg",
+      "summary": "《神话任务》是一部职场喜剧，故事围绕一群游戏开发者展开。他们负责搭建宏大的游戏世界、塑造英雄角色、谱写奇幻传奇。然而最激烈的交锋并不发生在虚拟游戏之内，而是发生在这间游戏工作室的办公室里。创意总监伊恩、首席工程师波比，连同策划、测试、管理、财务等一众性格迥异的伙伴，在创意分歧、利益博弈、职场关系与行业浪潮之中，一边打造爆款网游《渡鸦盛宴》及其后续资料片，一边面对理想、自尊、友情与现实资本的重重拉扯。从项目上线、团队分裂、自立门户，到几经波折再度重聚，这群游戏人在欢笑与矛盾中，探索创作的意义，寻找工作与生活的平衡。\n\nApple TV + 出品、育碧参与制作，罗布・麦克尔亨尼主创，一共四季。剧集以虚构爆款 MMO《神话任务：渡鸦盛宴》为载体，以轻松幽默的方式描绘游戏行业的开发百态，兼具喜剧、温情与对创意产业的思考。",
+      "updateNote": "最新: 天堂与地狱 (2025-03-25) | 共 4 季",
+      "time": "03-25",
       "tags": [
-        "剧情",
-        "犯罪"
+        "喜剧"
       ],
-      "status": "new",
-      "firstAirDate": "2025-04-10"
+      "status": "ended",
+      "firstAirDate": "2020-02-07"
     }
   ]
 }
