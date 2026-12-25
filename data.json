@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:05:04.144Z",
+  "updatedAt": "2026-12-25T08:23:45.165Z",
   "count": 20,
   "shows": [
     {
@@ -28,17 +28,17 @@
       "id": 292741,
       "title": "夜行杀机",
       "season": "S1",
-      "episode": "E9",
+      "episode": "E10",
       "category": [
         "thriller",
         "drama"
       ],
-      "rating": 7.6,
+      "rating": 7.5,
       "source": "Apple TV+",
       "poster": "https://image.tmdb.org/t/p/w300/8mUgCj3ucAt2gzf5lb23EfM2HjH.jpg",
       "summary": "恶名昭彰的连环杀手尤里克·沃尔特的一名受害者意外生还，警探乔纳·林分秒必争务求找出唯一仍然失踪的人，同时他的徒弟萨加·鲍尔则充当卧底，试图从杀手身上获得答案。改编自拉尔斯·克卜勒的小说《拉撒路》和《睡魔》。",
-      "updateNote": "最新: 重聚 (2026-12-17) | 下集: S1E10 2026-12-24播出 | 共 1 季",
-      "time": "12-17",
+      "updateNote": "最新: 善有恶报 (2026-12-24) | 共 1 季",
+      "time": "12-24",
       "tags": [
         "犯罪",
         "剧情",
@@ -115,6 +115,30 @@
       "firstAirDate": "2020-08-14"
     },
     {
+      "id": 254630,
+      "title": "12 12 12",
+      "season": "S1",
+      "episode": "E8",
+      "category": [
+        "action",
+        "thriller",
+        "drama"
+      ],
+      "rating": 6.2,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "summary": "一宗劫案，经历12个月密谋、12小时行动。盗贼若在12天内逃过法网，就会从此逍遥法外。故事横跨三条惊心动魄的时间线，一名联邦探员与一名职业罪犯在欧洲展开生死追逐。",
+      "updateNote": "最新: 血债血偿 (2026-12-23) | 共 1 季",
+      "time": "12-23",
+      "tags": [
+        "动作",
+        "犯罪",
+        "剧情"
+      ],
+      "status": "new",
+      "firstAirDate": "2026-11-12"
+    },
+    {
       "id": 95396,
       "title": "Severance",
       "season": "S3",
@@ -139,6 +163,28 @@
       "firstAirDate": "2022-02-17"
     },
     {
+      "id": 248830,
+      "title": "Stick",
+      "season": "S2",
+      "episode": "E9",
+      "category": [
+        "comedy",
+        "drama"
+      ],
+      "rating": 7.3,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/mmYoSZ23E3KcBaRpYkdSO6DRgTw.jpg",
+      "summary": "前职业高尔夫球手普莱斯·卡希尔在职业生涯受挫、婚姻破裂后，决定培养一名天赋出众却问题缠身的17岁少年桑提。在高尔夫球场内外，两人逐渐建立起特殊的关系，也各自寻找人生的新方向。",
+      "updateNote": "最新: 放手一挥 (2026-12-22) | 下集: S2E10 2026-12-29播出 | 共 2 季",
+      "time": "12-22",
+      "tags": [
+        "喜剧",
+        "剧情"
+      ],
+      "status": "new",
+      "firstAirDate": "2025-06-03"
+    },
+    {
       "id": 87917,
       "title": "For All Mankind",
       "season": "S5",
@@ -160,28 +206,6 @@
       ],
       "status": "new",
       "firstAirDate": "2019-11-01"
-    },
-    {
-      "id": 248830,
-      "title": "Stick",
-      "season": "S2",
-      "episode": "E9",
-      "category": [
-        "comedy",
-        "drama"
-      ],
-      "rating": 7.3,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/mmYoSZ23E3KcBaRpYkdSO6DRgTw.jpg",
-      "summary": "前职业高尔夫球手普莱斯·卡希尔在职业生涯受挫、婚姻破裂后，决定培养一名天赋出众却问题缠身的17岁少年桑提。在高尔夫球场内外，两人逐渐建立起特殊的关系，也各自寻找人生的新方向。",
-      "updateNote": "最新: 放手一挥 (2026-12-22) | 下集: S2E10 2026-12-29播出 | 共 2 季",
-      "time": "12-22",
-      "tags": [
-        "喜剧",
-        "剧情"
-      ],
-      "status": "new",
-      "firstAirDate": "2025-06-03"
     },
     {
       "id": 270476,
@@ -208,6 +232,26 @@
       "firstAirDate": "2026-04-28"
     },
     {
+      "id": 90282,
+      "title": "The Morning Show",
+      "season": "S5",
+      "episode": "E10",
+      "category": [
+        "drama"
+      ],
+      "rating": 7.7,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/mbwY3r58nreKPzkHPXmBrOqEnls.jpg",
+      "summary": "让我们揭开帷幕，聚焦每晨陪伴大众迎接新一天的新闻主播，走近早间新闻节目的台前幕后！",
+      "updateNote": "最新: 明知故犯 (2025-11-18) | 下集: S5E1 2027-03-30播出 | 共 5 季",
+      "time": "11-18",
+      "tags": [
+        "剧情"
+      ],
+      "status": "new",
+      "firstAirDate": "2019-11-01"
+    },
+    {
       "id": 93740,
       "title": "Foundation",
       "season": "S3",
@@ -228,50 +272,6 @@
       ],
       "status": "new",
       "firstAirDate": "2021-09-23"
-    },
-    {
-      "id": 254630,
-      "title": "12 12 12",
-      "season": "S1",
-      "episode": "E8",
-      "category": [
-        "action",
-        "thriller",
-        "drama"
-      ],
-      "rating": 6.2,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "summary": "一宗劫案，经历12个月密谋、12小时行动。盗贼若在12天内逃过法网，就会从此逍遥法外。故事横跨三条惊心动魄的时间线，一名联邦探员与一名职业罪犯在欧洲展开生死追逐。",
-      "updateNote": "最新: 血债血偿 (2026-12-23) | 共 1 季",
-      "time": "12-23",
-      "tags": [
-        "动作",
-        "犯罪",
-        "剧情"
-      ],
-      "status": "ended",
-      "firstAirDate": "2026-11-12"
-    },
-    {
-      "id": 90282,
-      "title": "The Morning Show",
-      "season": "S5",
-      "episode": "E10",
-      "category": [
-        "drama"
-      ],
-      "rating": 7.7,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/mbwY3r58nreKPzkHPXmBrOqEnls.jpg",
-      "summary": "让我们揭开帷幕，聚焦每晨陪伴大众迎接新一天的新闻主播，走近早间新闻节目的台前幕后！",
-      "updateNote": "最新: 明知故犯 (2025-11-18) | 下集: S5E1 2027-03-30播出 | 共 5 季",
-      "time": "11-18",
-      "tags": [
-        "剧情"
-      ],
-      "status": "new",
-      "firstAirDate": "2019-11-01"
     },
     {
       "id": 136311,
@@ -320,6 +320,28 @@
       "firstAirDate": "2019-11-01"
     },
     {
+      "id": 277439,
+      "title": "恐怖角",
+      "season": "S1",
+      "episode": "E10",
+      "category": [
+        "thriller",
+        "drama"
+      ],
+      "rating": 7.1,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/a4B0RX5XFOl3nsrG4DxTTntk1gZ.jpg",
+      "summary": "一名来自他们过去、恶名昭彰的杀手获释之际，一对婚姻美满律师夫妇的生活即将陷入风暴。",
+      "updateNote": "最新: 刽子手 (2026-07-30) | 共 1 季",
+      "time": "07-30",
+      "tags": [
+        "犯罪",
+        "剧情"
+      ],
+      "status": "ended",
+      "firstAirDate": "2026-06-04"
+    },
+    {
       "id": 202411,
       "title": "Monarch: Legacy of Monsters",
       "season": "S2",
@@ -344,28 +366,6 @@
       "firstAirDate": "2023-11-16"
     },
     {
-      "id": 277439,
-      "title": "恐怖角",
-      "season": "S1",
-      "episode": "E10",
-      "category": [
-        "thriller",
-        "drama"
-      ],
-      "rating": 7.1,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/a4B0RX5XFOl3nsrG4DxTTntk1gZ.jpg",
-      "summary": "一名来自他们过去、恶名昭彰的杀手获释之际，一对婚姻美满律师夫妇的生活即将陷入风暴。",
-      "updateNote": "最新: 刽子手 (2026-07-30) | 共 1 季",
-      "time": "07-30",
-      "tags": [
-        "犯罪",
-        "剧情"
-      ],
-      "status": "ended",
-      "firstAirDate": "2026-06-04"
-    },
-    {
       "id": 127235,
       "title": "Invasion",
       "season": "S3",
@@ -384,7 +384,7 @@
         "科幻",
         "剧情"
       ],
-      "status": "new",
+      "status": "ended",
       "firstAirDate": "2021-10-21"
     },
     {
@@ -406,7 +406,7 @@
         "科幻",
         "剧情"
       ],
-      "status": "new",
+      "status": "ended",
       "firstAirDate": "2024-05-07"
     },
     {
