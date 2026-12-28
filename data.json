@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T08:00:17.228Z",
+  "updatedAt": "2026-12-28T09:06:42.365Z",
   "count": 20,
   "shows": [
     {
@@ -25,29 +25,6 @@
       "firstAirDate": "2024-08-13"
     },
     {
-      "id": 292741,
-      "title": "夜行杀机",
-      "season": "S1",
-      "episode": "E10",
-      "category": [
-        "thriller",
-        "drama"
-      ],
-      "rating": 7.5,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/8mUgCj3ucAt2gzf5lb23EfM2HjH.jpg",
-      "summary": "恶名昭彰的连环杀手尤里克·沃尔特的一名受害者意外生还，警探乔纳·林分秒必争务求找出唯一仍然失踪的人，同时他的徒弟萨加·鲍尔则充当卧底，试图从杀手身上获得答案。改编自拉尔斯·克卜勒的小说《拉撒路》和《睡魔》。",
-      "updateNote": "最新: 善有恶报 (2026-12-22) | 共 1 季",
-      "time": "12-22",
-      "tags": [
-        "犯罪",
-        "剧情",
-        "悬疑"
-      ],
-      "status": "new",
-      "firstAirDate": "2026-10-29"
-    },
-    {
       "id": 95480,
       "title": "Slow Horses",
       "season": "S6",
@@ -69,6 +46,29 @@
       ],
       "status": "hot",
       "firstAirDate": "2022-04-01"
+    },
+    {
+      "id": 292741,
+      "title": "夜行杀机",
+      "season": "S1",
+      "episode": "E10",
+      "category": [
+        "thriller",
+        "drama"
+      ],
+      "rating": 7.5,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/8mUgCj3ucAt2gzf5lb23EfM2HjH.jpg",
+      "summary": "恶名昭彰的连环杀手尤里克·沃尔特的一名受害者意外生还，警探乔纳·林分秒必争务求找出唯一仍然失踪的人，同时他的徒弟萨加·鲍尔则充当卧底，试图从杀手身上获得答案。改编自拉尔斯·克卜勒的小说《拉撒路》和《睡魔》。",
+      "updateNote": "最新: 善有恶报 (2026-12-22) | 共 1 季",
+      "time": "12-22",
+      "tags": [
+        "犯罪",
+        "剧情",
+        "悬疑"
+      ],
+      "status": "new",
+      "firstAirDate": "2026-10-29"
     },
     {
       "id": 125988,
@@ -116,7 +116,7 @@
     },
     {
       "id": 254630,
-      "title": "12 12 12",
+      "title": "生死追逐",
       "season": "S1",
       "episode": "E8",
       "category": [
@@ -135,7 +135,7 @@
         "犯罪",
         "剧情"
       ],
-      "status": "new",
+      "status": "ended",
       "firstAirDate": "2026-11-12"
     },
     {
@@ -296,28 +296,6 @@
       "firstAirDate": "2023-01-26"
     },
     {
-      "id": 196322,
-      "title": "Dark Matter",
-      "season": "S2",
-      "episode": "E10",
-      "category": [
-        "scifi",
-        "drama"
-      ],
-      "rating": 7.8,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/vD7dohDoe2zF2XVqIfBrjMlXgQF.jpg",
-      "summary": "物理学教授杰森被另一个平行世界的自己绑架，失去了原本的家庭和人生。为了回到妻子丹妮拉与儿子查理身边，他进入神秘的穿越装置「盒子」，在无数平行宇宙中寻找回家的路，却意外引发多个版本的自己争夺同一个人生。随着平行世界逐渐失控，杰森一家被卷入一场关于身份、选择与命运的生存危机。",
-      "updateNote": "最新: 无法平静的生活 (2026-10-29) | 共 2 季",
-      "time": "10-29",
-      "tags": [
-        "科幻",
-        "剧情"
-      ],
-      "status": "ended",
-      "firstAirDate": "2024-05-07"
-    },
-    {
       "id": 277439,
       "title": "恐怖角",
       "season": "S1",
@@ -364,26 +342,26 @@
       "firstAirDate": "2019-11-01"
     },
     {
-      "id": 203744,
-      "title": "Sugar",
+      "id": 196322,
+      "title": "Dark Matter",
       "season": "S2",
-      "episode": "E8",
+      "episode": "E10",
       "category": [
-        "drama",
-        "thriller"
+        "scifi",
+        "drama"
       ],
-      "rating": 7.1,
+      "rating": 7.8,
       "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/u4uF5A3lkVFTcubBhrgm8WbCz9v.jpg",
-      "summary": "故事背景设定在洛杉矶，讲述一位神秘的私家侦探在与个人心魔斗争的同时，调查一位好莱坞制片人心爱孙女的失踪案。",
-      "updateNote": "最新: 像糖一样 (2026-08-06) | 共 2 季",
-      "time": "08-06",
+      "poster": "https://image.tmdb.org/t/p/w300/vD7dohDoe2zF2XVqIfBrjMlXgQF.jpg",
+      "summary": "物理学教授杰森被另一个平行世界的自己绑架，失去了原本的家庭和人生。为了回到妻子丹妮拉与儿子查理身边，他进入神秘的穿越装置「盒子」，在无数平行宇宙中寻找回家的路，却意外引发多个版本的自己争夺同一个人生。随着平行世界逐渐失控，杰森一家被卷入一场关于身份、选择与命运的生存危机。",
+      "updateNote": "最新: 无法平静的生活 (2026-10-29) | 共 2 季",
+      "time": "10-29",
       "tags": [
-        "剧情",
-        "悬疑"
+        "科幻",
+        "剧情"
       ],
       "status": "ended",
-      "firstAirDate": "2024-04-04"
+      "firstAirDate": "2024-05-07"
     },
     {
       "id": 127235,
@@ -452,6 +430,28 @@
       ],
       "status": "new",
       "firstAirDate": "2025-11-06"
+    },
+    {
+      "id": 203744,
+      "title": "Sugar",
+      "season": "S2",
+      "episode": "E8",
+      "category": [
+        "drama",
+        "thriller"
+      ],
+      "rating": 7.1,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/u4uF5A3lkVFTcubBhrgm8WbCz9v.jpg",
+      "summary": "故事背景设定在洛杉矶，讲述一位神秘的私家侦探在与个人心魔斗争的同时，调查一位好莱坞制片人心爱孙女的失踪案。",
+      "updateNote": "最新: 像糖一样 (2026-08-06) | 共 2 季",
+      "time": "08-06",
+      "tags": [
+        "剧情",
+        "悬疑"
+      ],
+      "status": "ended",
+      "firstAirDate": "2024-04-04"
     }
   ]
 }
