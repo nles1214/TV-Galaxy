@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-29T08:58:20.593Z",
+  "updatedAt": "2026-12-30T08:51:38.111Z",
   "count": 20,
   "shows": [
     {
       "id": 130853,
       "title": "坏猴子",
       "season": "S2",
-      "episode": "E4",
+      "episode": "E5",
       "category": [
         "comedy",
         "thriller"
@@ -15,8 +15,8 @@
       "source": "Apple TV+",
       "poster": "https://image.tmdb.org/t/p/w300/hE0F8gAafaNWadntvcnkWFt6SFj.jpg",
       "summary": "佛罗里达州前警探安德鲁·扬西因一条被游客发现的人类断臂，意外卷入一桩谋杀案。随着调查深入，他逐渐揭开当地贪腐、贪婪与环境破坏交织的黑暗秘密。",
-      "updateNote": "最新: 狼是群居动物 (2026-12-22) | 下集: S2E5 2026-12-29播出 | 共 2 季",
-      "time": "12-22",
+      "updateNote": "最新: 收拾扬西 (2026-12-29) | 下集: S2E6 2027-01-05播出 | 共 2 季",
+      "time": "12-29",
       "tags": [
         "喜剧",
         "犯罪"
@@ -140,7 +140,7 @@
     },
     {
       "id": 254630,
-      "title": "生死追逐",
+      "title": "12 12 12",
       "season": "S1",
       "episode": "E8",
       "category": [
@@ -148,7 +148,7 @@
         "thriller",
         "drama"
       ],
-      "rating": 6.2,
+      "rating": 6.3,
       "source": "Apple TV+",
       "poster": "https://image.tmdb.org/t/p/w300/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
       "summary": "一宗劫案，经历12个月密谋、12小时行动。盗贼若在12天内逃过法网，就会从此逍遥法外。故事横跨三条惊心动魄的时间线，一名联邦探员与一名职业罪犯在欧洲展开生死追逐。",
@@ -189,7 +189,7 @@
       "id": 248830,
       "title": "Stick",
       "season": "S2",
-      "episode": "E9",
+      "episode": "E10",
       "category": [
         "comedy",
         "drama"
@@ -198,34 +198,14 @@
       "source": "Apple TV+",
       "poster": "https://image.tmdb.org/t/p/w300/mmYoSZ23E3KcBaRpYkdSO6DRgTw.jpg",
       "summary": "前职业高尔夫球手普莱斯·卡希尔在职业生涯受挫、婚姻破裂后，决定培养一名天赋出众却问题缠身的17岁少年桑提。在高尔夫球场内外，两人逐渐建立起特殊的关系，也各自寻找人生的新方向。",
-      "updateNote": "最新: 放手一挥 (2026-12-22) | 下集: S2E10 2026-12-29播出 | 共 2 季",
-      "time": "12-22",
+      "updateNote": "最新: 旁若无人 (2026-12-29) | 共 2 季",
+      "time": "12-29",
       "tags": [
         "喜剧",
         "剧情"
       ],
       "status": "new",
       "firstAirDate": "2025-06-03"
-    },
-    {
-      "id": 90282,
-      "title": "The Morning Show",
-      "season": "S5",
-      "episode": "E10",
-      "category": [
-        "drama"
-      ],
-      "rating": 7.7,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/mbwY3r58nreKPzkHPXmBrOqEnls.jpg",
-      "summary": "让我们揭开帷幕，聚焦每晨陪伴大众迎接新一天的新闻主播，走近早间新闻节目的台前幕后！",
-      "updateNote": "最新: 明知故犯 (2025-11-18) | 下集: S5E1 2027-03-30播出 | 共 5 季",
-      "time": "11-18",
-      "tags": [
-        "剧情"
-      ],
-      "status": "new",
-      "firstAirDate": "2019-11-01"
     },
     {
       "id": 93740,
@@ -248,6 +228,26 @@
       ],
       "status": "new",
       "firstAirDate": "2021-09-23"
+    },
+    {
+      "id": 90282,
+      "title": "The Morning Show",
+      "season": "S5",
+      "episode": "E10",
+      "category": [
+        "drama"
+      ],
+      "rating": 7.7,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/mbwY3r58nreKPzkHPXmBrOqEnls.jpg",
+      "summary": "让我们揭开帷幕，聚焦每晨陪伴大众迎接新一天的新闻主播，走近早间新闻节目的台前幕后！",
+      "updateNote": "最新: 明知故犯 (2025-11-18) | 下集: S5E1 2027-03-30播出 | 共 5 季",
+      "time": "11-18",
+      "tags": [
+        "剧情"
+      ],
+      "status": "new",
+      "firstAirDate": "2019-11-01"
     },
     {
       "id": 270476,
@@ -342,6 +342,28 @@
       "firstAirDate": "2019-11-01"
     },
     {
+      "id": 127235,
+      "title": "Invasion",
+      "season": "S3",
+      "episode": "E10",
+      "category": [
+        "scifi",
+        "drama"
+      ],
+      "rating": 7,
+      "source": "Apple TV+",
+      "poster": "https://image.tmdb.org/t/p/w300/cKDdeHU8uRn1p8pLCqqFRNKkZGc.jpg",
+      "summary": "对人类生存构成威胁的外星物种访问地球。身处世界不同角落的五个普通人努力理解自己周围不断发生的混乱状况时，剧集通过他们的视角将各种事件一一实时展开。",
+      "updateNote": "最新: 尽头 (2025-10-23) | 共 3 季",
+      "time": "10-23",
+      "tags": [
+        "科幻",
+        "剧情"
+      ],
+      "status": "ended",
+      "firstAirDate": "2021-10-21"
+    },
+    {
       "id": 196322,
       "title": "Dark Matter",
       "season": "S2",
@@ -364,26 +386,26 @@
       "firstAirDate": "2024-05-07"
     },
     {
-      "id": 127235,
-      "title": "Invasion",
-      "season": "S3",
-      "episode": "E10",
+      "id": 225171,
+      "title": "Pluribus",
+      "season": "S1",
+      "episode": "E9",
       "category": [
-        "scifi",
-        "drama"
+        "drama",
+        "scifi"
       ],
-      "rating": 7,
+      "rating": 7.9,
       "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/cKDdeHU8uRn1p8pLCqqFRNKkZGc.jpg",
-      "summary": "对人类生存构成威胁的外星物种访问地球。身处世界不同角落的五个普通人努力理解自己周围不断发生的混乱状况时，剧集通过他们的视角将各种事件一一实时展开。",
-      "updateNote": "最新: 尽头 (2025-10-23) | 共 3 季",
-      "time": "10-23",
+      "poster": "https://image.tmdb.org/t/p/w300/4ieJBJeq97e6KGrndAL6ZAgtRmi.jpg",
+      "summary": "天文学家发现神秘信号后，一种外星病毒迅速感染人类，将绝大多数人连接成共享意识的“联合体”。小说家卡萝尔·斯图尔卡却对病毒免疫，成为少数保持独立意识的人，并试图阻止全人类被“幸福”彻底同化。",
+      "updateNote": "最新: 女孩或世界 (2025-12-23) | 共 1 季",
+      "time": "12-23",
       "tags": [
-        "科幻",
-        "剧情"
+        "剧情",
+        "科幻"
       ],
-      "status": "ended",
-      "firstAirDate": "2021-10-21"
+      "status": "new",
+      "firstAirDate": "2025-11-06"
     },
     {
       "id": 202411,
@@ -408,28 +430,6 @@
       ],
       "status": "new",
       "firstAirDate": "2023-11-16"
-    },
-    {
-      "id": 225171,
-      "title": "Pluribus",
-      "season": "S1",
-      "episode": "E9",
-      "category": [
-        "drama",
-        "scifi"
-      ],
-      "rating": 7.9,
-      "source": "Apple TV+",
-      "poster": "https://image.tmdb.org/t/p/w300/4ieJBJeq97e6KGrndAL6ZAgtRmi.jpg",
-      "summary": "天文学家发现神秘信号后，一种外星病毒迅速感染人类，将绝大多数人连接成共享意识的“联合体”。小说家卡萝尔·斯图尔卡却对病毒免疫，成为少数保持独立意识的人，并试图阻止全人类被“幸福”彻底同化。",
-      "updateNote": "最新: 女孩或世界 (2025-12-23) | 共 1 季",
-      "time": "12-23",
-      "tags": [
-        "剧情",
-        "科幻"
-      ],
-      "status": "new",
-      "firstAirDate": "2025-11-06"
     },
     {
       "id": 203744,
